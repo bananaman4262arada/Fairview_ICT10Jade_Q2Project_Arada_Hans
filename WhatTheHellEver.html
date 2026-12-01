@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2nd Quarter Portfolio | School Club Members</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.3.1/core.js"></script>
+</head>
+<body style="font-family: sans-serif; background-color: white; margin: 0;">
+
+    <nav style="background: darkgreen; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+    <a href="index.html" style="color: white; font-weight: bold; font-size: 1.2rem; text-decoration: none;">Q2 PyScript Portfolio</a>
+    <div style="display: flex; gap: 1.25rem; flex-wrap: wrap;">
+        <a href="index.html" style="color: white; text-decoration: none;">Seatwork 1: Member Checker</a>
+        <a href="Fdrill2.html" style="color: white; text-decoration: none;">Skills Test: Element Checker</a>
+        <a href="WhatTheHellEver.html" style="color: lightgreen; font-weight: bold; text-decoration: underline;">Drill 2: Club Roster</a>
+        <a href="creator.html" style="color: white; text-decoration: none;">Meet the Creator</a>
+    </div>
+    </nav>
+
+
+    <main style="display: grid; place-items: center; min-height: calc(100vh - 64px); padding: 1.5rem; box-sizing: border-box;">
+    <div style="background: white; width: 100%; max-width: 650px; border-radius: 10px; border: 1px solid lightgreen; overflow: hidden;">        <div style="background: darkgreen; color: white; text-align: center; padding: 1.75rem 1.5rem;">
+        <h1 style="margin: 0; font-size: 1.75rem;">School Club Members</h1>
+        <p style="margin: 0.4rem 0 0; font-size: 0.95rem; color: lightgreen;">Drill 2 — Join the Glee Club Roster</p>
+    </div>
+
+    <div style="padding: 1.75rem;">
+    <div style="background: white; border: 1px solid lightgreen; color: darkgreen; padding: 0.9rem 1.1rem; border-radius: 6px; margin-bottom: 1.5rem; font-size: 0.95rem;">
+        <p>Instructions:</p><br>
+        <p>Enter your First Name and Surname to add yourself to the combined Grade 7–10 club roster.</p>
+    </div>
+
+    <form onsubmit="event.preventDefault();">
+    <label for="num1" style="display: block; font-weight: bold; color: black; margin-bottom: 0.4rem;">First Name</label>
+    <input type="text" id="num1" placeholder="First Name" required style="width: 100%; padding: 0.75rem; font-size: 1rem; border: 1px solid lightgreen; border-radius: 6px; box-sizing: border-box; margin-bottom: 1rem;">
+
+    <label for="num2" style="display: block; font-weight: bold; color: black; margin-bottom: 0.4rem;">Surname</label>
+    <input type="text" id="num2" placeholder="Surname" required style="width: 100%; padding: 0.75rem; font-size: 1rem; border: 1px solid #c4d6ca; border-radius: 6px; box-sizing: border-box; margin-bottom: 1.25rem;">
+
+    <button type="button" py-click="checkNum" style="width: 100%; padding: 0.8rem; font-size: 1rem; font-weight: bold; background: green; color: white; border: none; border-radius: 6px; cursor: pointer;">Join & View Roster</button>
+    </form>
+
+    <hr style="border: none; border-top: 1px solid white; margin: 1.5rem 0 1rem;">
+    <div style="font-weight: bold; color: darkgreen; margin-bottom: 0.6rem;">Updated Roster</div>
+    <div id="output1" style="background: whitesmoke; border-left: 5px solid darkgreen; padding: 1rem 1.25rem; border-radius: 4px; line-height: 1.7; color: black; min-height: 24px;"></div>
+    </div>
+    </div>
+    </main>
+
+    <script type="py" src="drill2.py"></script>
+</body>
+</html>
